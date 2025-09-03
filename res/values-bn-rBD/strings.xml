@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dream_sapps_body_authenticating_ing">সত্যায়ন করা হচ্ছে…</string>
+    <string name="dream_sapps_body_contact_customer_service_to_complete_your_purchase">আপনার ক্রয় সম্পন্ন করতে গ্রাহক সেবায় যোগাযোগ করুন।</string>
+    <string name="dream_sapps_body_your_purchase_is_complete">আপনার ক্রয় সম্পন্ন হয়েছে৷</string>
+    <string name="mids_sapps_body_waiting_ing">অপেক্ষমাণ…</string>
+    <string name="mids_sapps_header_samsung_in_app_purchase_abb">Samsung In-App Purchase</string>
+    <string name="mids_sapps_header_update_galaxy_apps">Galaxy Apps আপডেট করুন</string>
+    <string name="mids_sapps_pop_a_new_version_is_available_galaxy_apps_will_be_updated_to_the_latest_version_to_complete_this_purchase">একটি নতুন সংস্করণ আছে৷ এই ক্রয় সম্পন্ন করতে Galaxy Apps সর্বসাম্প্রতিক সংস্করণে আপডেট করা হবে।</string>
+    <string name="mids_sapps_pop_an_invalid_value_has_been_provided_for_samsung_in_app_purchase">Samsung In-App Purchase-এর জন্য একটি অকার্যকর মান দেয়া হয়েছে৷</string>
+    <string name="mids_sapps_pop_payment_canceled">পেমেন্ট বাতিল হয়েছে৷</string>
+    <string name="mids_sapps_pop_to_purchase_items_you_need_to_install_samsung_in_app_purchase_install_q">আইটেম কেনার জন্য, আপনাকে Samsung In-App Purchase ইনস্টল করতে হবে৷ ইনস্টল করবেন?</string>
+    <string name="mids_sapps_pop_unable_to_open_samsung_in_app_purchase_msg">Samsung In-App Purchase খুলতে অক্ষম৷ ‘অনুমতি’-তে যান, তারপর প্রয়োজনীয় অনুমতিগুলো দিয়ে আবার চেষ্টা করুন৷</string>
+    <string name="mids_sapps_pop_unknown_error_occurred">অজানা ত্রুটি ঘটেছে।</string>
+    <string name="snap_connect_login_button_text">Snapchat-এর সাথে সংযোগ স্থাপন করুন</string>
+    <string name="snap_kit_bitmoji_connection_error">সংযোগ ত্রুটি</string>
+    <string name="snap_kit_bitmoji_connection_error_desc">কিছু ভুল হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="snap_kit_bitmoji_connection_lost">সংযোগ বিচ্ছিন্ন</string>
+    <string name="snap_kit_bitmoji_connection_lost_desc">অনুগ্রহ করে, আপনার সংযোগ খতিয়ে দেখে আবার চেষ্টা করুন।</string>
+    <string name="snap_kit_bitmoji_create_avatar">Bitmoji তৈরী করুন</string>
+    <string name="snap_kit_bitmoji_create_avatar_bottom_text">আপনাকে Snapchat অ্যাপে নিয়ে যাওয়া হবে</string>
+    <string name="snap_kit_bitmoji_create_avatar_title">আপনার অভতার তৈরি করুন আর আপনাকে তারকা বানিয়ে তৈরি হাজার-হাজার স্টিকার পান!</string>
+    <string name="snap_kit_bitmoji_login_bottom_text">আপনাকে Snapchat-এ নিয়ে যাওয়া হবে</string>
+    <string name="snap_kit_bitmoji_login_title">Bitmoji স্টিকার ব্যবহারের সাথে সংযুক্ত করুন</string>
+    <string name="snap_kit_bitmoji_no_permission_text">Bitmoji স্টিকার ব্যবহার করতে<b>"
+Bitmoji অনুমতি চালু করুন"</b></string>
+    <string name="snap_kit_bitmoji_no_results">কোনো ফলাফল পাওয়া যায়নি</string>
+    <string name="snap_kit_bitmoji_retry">পুনরায় চেষ্টা করুন</string>
+    <string name="snap_kit_bitmoji_search_hint">Bitmoji অনুসন্ধান করুন...</string>
+    <string name="snap_kit_bitmoji_turn_on">চালু করুন</string>
+</resources>

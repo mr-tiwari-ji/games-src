@@ -1,0 +1,81 @@
+.class public final Lcom/snapchat/kit/sdk/l;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ldagger/internal/Factory;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ldagger/internal/Factory<",
+        "Ljava/lang/String;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final a:Lcom/snapchat/kit/sdk/j;
+
+
+# direct methods
+.method private constructor <init>(Lcom/snapchat/kit/sdk/j;)V
+    .locals 0
+
+    .line 10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    iput-object p1, p0, Lcom/snapchat/kit/sdk/l;->a:Lcom/snapchat/kit/sdk/j;
+
+    return-void
+.end method
+
+.method public static a(Lcom/snapchat/kit/sdk/j;)Ldagger/internal/Factory;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/snapchat/kit/sdk/j;",
+            ")",
+            "Ldagger/internal/Factory<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .line 21
+    new-instance v0, Lcom/snapchat/kit/sdk/l;
+
+    invoke-direct {v0, p0}, Lcom/snapchat/kit/sdk/l;-><init>(Lcom/snapchat/kit/sdk/j;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final synthetic get()Ljava/lang/Object;
+    .locals 2
+
+    .line 1016
+    iget-object v0, p0, Lcom/snapchat/kit/sdk/l;->a:Lcom/snapchat/kit/sdk/j;
+
+    .line 1017
+    invoke-virtual {v0}, Lcom/snapchat/kit/sdk/j;->c()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "Cannot return null from a non-@Nullable @Provides method"
+
+    .line 1016
+    invoke-static {v0, v1}, Ldagger/internal/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    return-object v0
+.end method

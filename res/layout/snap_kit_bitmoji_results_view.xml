@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/snap_kit_bitmoji_results_container" android:background="?snapKitBitmojiBackgroundColor" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/snap_kit_bitmoji_results_grid" android:paddingLeft="@dimen/snap_kit_bitmoji_sticker_padding" android:paddingTop="@dimen/snap_kit_bitmoji_results_padding_top" android:paddingRight="@dimen/snap_kit_bitmoji_sticker_padding" android:paddingBottom="@dimen/snap_kit_bitmoji_sticker_padding" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="never" />
+    <FrameLayout android:id="@id/snap_kit_bitmoji_results_bar" android:background="@drawable/snap_kit_bitmoji_search_bar_background" android:layout_width="fill_parent" android:layout_height="@dimen/snap_kit_bitmoji_search_bar_height">
+        <ImageView style="@style/SnapKitBitmojiSearchIcon" />
+        <ImageView style="@style/SnapKitBitmojiSearchBackButton" />
+        <ImageView android:id="@id/snap_kit_bitmoji_results_clear_button" style="@style/SnapKitBitmojiSearchClearButton" />
+        <include android:layout_gravity="start|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/snap_kit_bitmoji_results_tag_tile_margin_start" layout="@layout/snap_kit_bitmoji_tag_tile" />
+    </FrameLayout>
+</FrameLayout>

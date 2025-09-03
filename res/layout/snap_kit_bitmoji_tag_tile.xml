@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.snapchat.kit.sdk.bitmoji.ui.view.TagTileContainerView style="@style/SnapKitBitmojiTagTileContainer"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.snapchat.kit.sdk.bitmoji.ui.view.TagTileView android:id="@id/snap_kit_bitmoji_tag_tile" style="@style/SnapKitBitmojiTagTile" />
+</com.snapchat.kit.sdk.bitmoji.ui.view.TagTileContainerView>

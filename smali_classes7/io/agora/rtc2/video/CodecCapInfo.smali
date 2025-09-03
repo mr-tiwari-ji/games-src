@@ -1,0 +1,66 @@
+.class public Lio/agora/rtc2/video/CodecCapInfo;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public codecCapMask:I
+
+.field public codecType:I
+
+
+# direct methods
+.method public constructor <init>(II)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "codecType",
+            "codecCapMask"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lio/agora/rtc2/video/CodecCapInfo;->codecType:I
+
+    iput p2, p0, Lio/agora/rtc2/video/CodecCapInfo;->codecCapMask:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public SetCodecCapMask(I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "codecCapMask"
+        }
+    .end annotation
+
+    iput p1, p0, Lio/agora/rtc2/video/CodecCapInfo;->codecCapMask:I
+
+    return-void
+.end method
+
+.method public SetCodecType(I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "codecType"
+        }
+    .end annotation
+
+    iput p1, p0, Lio/agora/rtc2/video/CodecCapInfo;->codecType:I
+
+    return-void
+.end method

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/snap_kit_bitmoji_tag_tile_shadow_inset" android:top="@dimen/snap_kit_bitmoji_tag_tile_shadow_inset" android:right="@dimen/snap_kit_bitmoji_tag_tile_shadow_inset">
+        <shape>
+            <solid android:color="?snapKitBitmojiSearchPillShadowColor" />
+            <corners android:radius="@dimen/snap_kit_bitmoji_tag_tile_shadow_radius" />
+        </shape>
+    </item>
+</layer-list>

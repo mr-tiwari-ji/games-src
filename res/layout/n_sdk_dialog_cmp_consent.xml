@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/cmp_and_pp_container" android:background="@drawable/n_sdk_bg_cmp_consent_dialog_bg" android:layout_width="327.0dip" android:layout_height="483.0dip" android:layout_centerInParent="true">
+        <RelativeLayout android:id="@id/cmp_consent_title_container" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+            <ImageView android:id="@id/cmp_consent_back" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginTop="8.0dip" android:src="@drawable/n_sdk_bg_pp_consent_back" android:layout_marginStart="14.0dip" />
+            <TextView android:textSize="16.0dip" android:textStyle="bold" android:textColor="#ff010101" android:id="@id/cmp_consent_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/n_sdk_cmp_consent_title" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <com.mattel.nosdk.web.OmniWebView android:scrollbarSize="7.0dip" android:scrollbarThumbVertical="@drawable/n_sdk_privacy_web_scroll_bar" android:scrollbarTrackVertical="@drawable/n_sdk_bg_privacy_web_scroll_bar" android:scrollbarStyle="outsideInset" android:id="@id/cmp_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="14.0dip" android:layout_below="@id/cmp_consent_title_container" android:fadeScrollbars="false" />
+        <View android:id="@id/line" android:background="#ffd9d9d9" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_below="@id/cmp_consent_title_container" />
+    </RelativeLayout>
+</RelativeLayout>

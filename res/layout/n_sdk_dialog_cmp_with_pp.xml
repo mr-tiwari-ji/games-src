@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.5" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/cmp_and_pp_container" android:background="@drawable/n_sdk_bg_cmp_dialog_bg" android:layout_width="327.0dip" android:layout_height="483.0dip" android:layout_centerInParent="true">
+        <com.mattel.nosdk.web.OmniWebView android:scrollbarSize="7.0dip" android:scrollbarThumbVertical="@drawable/n_sdk_privacy_web_scroll_bar" android:scrollbarTrackVertical="@drawable/n_sdk_bg_privacy_web_scroll_bar" android:scrollbarStyle="outsideInset" android:id="@id/cmp_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_above="@id/cmp_agree_consent" android:layout_alignParentTop="true" android:fadeScrollbars="false" />
+        <Button android:textSize="16.0dip" android:textStyle="normal" android:textColor="#ffffffff" android:id="@id/cmp_agree_consent" android:background="@drawable/n_sdk_bg_cmp_and_pp_button_selector" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="16.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="12.0dip" android:text="@string/n_sdk_cmp_agree_consent" android:layout_alignParentBottom="true" android:textAllCaps="false" />
+    </RelativeLayout>
+</RelativeLayout>
